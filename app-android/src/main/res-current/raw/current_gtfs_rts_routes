@@ -7,11 +7,9 @@
 7,'7','Marda Loop','',55,3
 8,'8','N Pte Term / Foothills Medical Ctr','',56,3
 9,'9','Dalhousie Station / Chinook Station','',57,3
-10,'10','City Hall / Southcentre','',1567,3
-11,'11','Southwest Loop','',1568,3
-12,'12','Southwest Loop','',1569,3
+10,'10','MacLeod Trail','',1567,3
+12,'12','Elbow Drive','',1569,3
 13,'13','Altadore','',1570,3
-14,'14','Bridlewood / Cranston','',1571,3
 15,'15','Deerfoot Meadows','',1572,3
 17,'17','Renfrew / Ramsay','',1574,3
 19,'19','16 Avenue North','',1576,3
@@ -20,28 +18,28 @@
 22,'22','Richmond Rd SW','',1600,3
 23,'23','52 St E','',1601,3
 24,'24','Ogden','',1602,3
+25,'25','Fish Creek Crossing','',1603,3
 26,'26','Sarcee Trail Crosstown','',1604,3
-27,'27','Willowglen','',1605,3
 28,'28','Deer Run','',1606,3
 29,'29','Queensland','',1607,3
+30,'30','Sundance','',1629,3
+31,'31','Chaparral','',1630,3
 32,'32','Huntington / Sunridge','',1631,3
 33,'33','Vista Heights / Rundle','',1632,3
 34,'34','Pineridge','',1633,3
 35,'35','Bonavista / Canyon Meadows','',1634,3
 36,'36','Riverbend','',1635,3
-37,'37','Heritage Station / Canyon Meadows','',1636,3
 38,'38','North Crosstown','',1637,3
 40,'40','Crowfoot Station / North Hill','',1660,3
 41,'41','Lynnwood','',1661,3
 42,'42','Marlborough','',1662,3
 43,'43','36 Street East','',1663,3
-44,'44','Deer Ridge','',1664,3
 46,'46','MacEwan','',1666,3
 47,'47','Sandstone','',1667,3
 48,'48','Rundle','',1668,3
 49,'49','Forest Heights','',1669,3
 51,'51','West Springs / Discovery Ridge','',1692,3
-52,'52','Evergreen / Somerset-Bridlewood Sta','',1693,3
+52,'52','Evergreen / Midnapore','',1693,3
 53,'53','Brentwood Station / Greenwood','',1694,3
 54,'54','Edgevalley','',1695,3
 55,'55','Falconridge','',1696,3
@@ -63,12 +61,10 @@
 75,'75','Somerset - Mahogany','',1758,3
 76,'76','Hawkwood','',1759,3
 77,'77','Edgemont','',1760,3
-78,'78','Sundance / Chaparral','',1761,3
 79,'79','Cranston / Mahogany','',1762,3
 80,'80','Homestead','',1784,3
-81,'81','MacLeod Tr S','',1785,3
+81,'81','Highfield','',1785,3
 82,'82','Nolan Hill','',1786,3
-83,'83','Parkland','',1787,3
 86,'86','Coventry','',1790,3
 87,'87','Applewood / 17 Av SE','',1791,3
 89,'89','Lions Park - North Pointe','',1793,3
@@ -83,12 +79,15 @@
 99,'99','Acadia / Oakridge','',1824,3
 100,'100','Airport','',48625,3
 101,'101','Inglewood','',48626,3
-102,'102','Millrise / Silverado','',48627,3
+102,'102','Silverado','',48627,3
+103,'103','Kingsland','',48628,3
 104,'104','Sunnyside / University Of Calgary','',48629,3
 105,'105','Dalhousie Sta / Lions Pk Sta','',48630,3
+107,'107','Millrise','',48632,3
 108,'108','Paskapoo Slopes','',48633,3
 109,'109','Harvest Hills','',48634,3
 111,'111','Old Banff Coach Road','',48657,3
+112,'112','Bridlewood','',48658,3
 113,'113','North Ranchlands / Scenic Acres','',48659,3
 114,'114','Panorama','',48660,3
 115,'115','Symons Valley Parkway','',48661,3
@@ -96,10 +95,10 @@
 117,'117','McKenzie Towne Express','00BBE5',48663,3
 119,'119','Freeport','',48665,3
 120,'120','Silver Springs','',48687,3
+122,'122','Centre Avenue NE','',48689,3
 124,'124','Evanston','',48691,3
 125,'125','Cedarbrae','',48692,3
-126,'126','Braeside','',48693,3
-127,'127','Maryvale / Franklin Industrial','',48694,3
+127,'127','Maryvale','',48694,3
 128,'128','East Skyview Ranch / Redstone','',48695,3
 129,'129','Dalhousie Station / Sage Hill','',48696,3
 131,'131','East Bow Express','00BBE5',48719,3
@@ -126,7 +125,6 @@
 164,'164','Aspen Summit','',48815,3
 167,'167','Legacy','',48818,3
 169,'169','Rocky Ridge','',48820,3
-194,'194','Chaparral Valley / Wolf Willow','',48908,3
 299,'299','Arbour Lake','',49874,3
 301,'MG','MAX Grn North Pte / City Ctr','295F40',50548,3
 302,'302','BRT Southeast / City Centre','',50549,3
@@ -140,6 +138,7 @@
 440,'440','Chateau Estates / Franklin Station','',51632,3
 500,'500','Airport Express','00BBE5',52469,3
 503,'503','Symons Valley Express','00BBE5',52472,3
+507,'507','Somerset Express','00BBE5',52476,3
 555,'555','Dashmesh Centre','',52629,3
 697,'697','14 St NW / Various Schools','E4A024',53716,3
 698,'698','17th Ave / Western Canada / St Mary''s','E4A024',53717,3
@@ -192,6 +191,7 @@
 772,'772','Robert Thirsk / Citadel','E4A024',54610,3
 773,'773','Robert Thirsk / Rocky Ridge','E4A024',54611,3
 774,'774','Robert Thirsk / Royal Oak','E4A024',54612,3
+775,'775','WiseWood / Ogden','E4A024',54613,3
 776,'776','Wise Wood / Palliser / Oakridge','E4A024',54614,3
 778,'778','Wise Wood / Woodlands','E4A024',54616,3
 779,'779','WiseWood / Riverbend','E4A024',54617,3
@@ -208,7 +208,7 @@
 798,'798','Annie Gale / Taradale','E4A024',54678,3
 799,'799','Annie Gale / Coral Springs','E4A024',54679,3
 801,'801','Brebeuf / RoyalOak / RockyRidge','E4A024',55353,3
-802,'802','Brebeuf / Hawkwood','E4A024',55354,3
+803,'803','St Jean Brebeuf / Livingston','E4A024',55355,3
 809,'809','St Francis / NolanHill / Edgemont','E4A024',55361,3
 811,'811','St Francis / Tuscany','E4A024',55384,3
 812,'812','St Francis / E Arbour Lake / Citadel','E4A024',55385,3
